@@ -1,0 +1,51 @@
+# Privacy Policy for SeeIt
+
+**Last Updated:** September 28, 2026
+
+Welcome to **SeeIt** ("we", "our", or "us"). We value your privacy and are committed to protecting any personal data you may share while using our application. This Privacy Policy explains our practices regarding data collection, usage, and disclosure.
+
+---
+
+### 1. Information We Do Not Collect
+* **Personal Data:** We do not collect personal identification information such as your name, email address, phone number, or physical location.
+* **User Files and Media:** SeeIt processes images and hidden files entirely on your local device. None of your media, secret messages, or encrypted files are ever uploaded, transferred, or stored on external servers or cloud services.
+* **No Account Required:** You can use all core features of SeeIt without registering an account.
+
+---
+
+### 2. Device Permissions
+To function properly, SeeIt may request the following permissions on your device:
+* **Storage / Media Access:** Required solely to select cover images and save encoded/decoded output files locally on your device.
+
+We do not use these permissions to track your activity or access files unrelated to the app's functionality.
+
+---
+
+### 3. Third-Party Links & Advertising (SmartLinks)
+SeeIt is a free tool. To support maintenance and development, the app may include sponsor links or direct advertising links (such as Monetag SmartLinks).
+
+* **External Browser Execution:** When you choose to click a sponsor link or support button, the URL opens in your default external web browser (e.g., Google Chrome). 
+* **Independent Third-Party Policies:** Once redirected to an external browser, we do not control the destination websites or ad networks. These third parties may use cookies, tracking tags, and collect device-specific information in accordance with their own privacy policies.
+* **No In-App Background Tracking:** SeeIt does not bundle proprietary advertising SDKs or background tracking modules inside the application.
+
+---
+
+### 4. Open Source & Transparency
+SeeIt is committed to transparency and open-source principles. The source code for the application is publicly available for review and audit at:
+[https://github.com/talekarvishwa771-cpu/seeit-app](https://github.com/talekarvishwa771-cpu/seeit-app)
+
+---
+
+### 5. Children's Privacy
+Our application does not knowingly collect or solicit personal information from children under the age of 13. If you believe any child data has been inadvertently collected, please reach out to us so we can take immediate corrective measures.
+
+---
+
+### 6. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last Updated" date. We encourage users to periodically check this page for any revisions.
+
+---
+
+### 7. Contact Us
+If you have any questions or feedback regarding this Privacy Policy or SeeIt, you can reach out via GitHub Issues:
+* **GitHub Repository:** [https://github.com/talekarvishwa771-cpu/seeit-app](https://github.com/talekarvishwa771-cpu/seeit-app)
